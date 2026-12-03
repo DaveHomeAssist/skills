@@ -6,54 +6,55 @@ purpose: Stable session identity with established project emoji categories
 
 # Session naming
 
-Canonical rule, updated at Dave's direction on 2026-11-17. Repository adapters,
+Canonical rule, updated at Dave's direction on 2026-12-02. Repository adapters,
 logging skills, memories and communications instructions defer here. Direct
 current user instructions and deliberate manual titles take precedence. This
-replaces the 2026-11-03 `<emoji> | <Title> | <Phase> | <MM-DD>` rule and every
-earlier status-light (🚦, "→ state, reason"), project-name-first and
-time-in-the-middle scheme.
+replaces the 2026-11-17 `<group emoji> | PHASE | Durable Purpose | MM-DD h:mm AM/PM`
+rule and every earlier status-light (🚦, "→ state, reason"), project-name-first
+and time-in-the-middle scheme.
 
 ## Format
 
-`<group emoji> | PHASE | Durable Purpose | MM-DD h:mm AM/PM`
+`emoji | Project/Category | Phase | Title | MM-DD`
 
-- `❄️ | FIX | Studio P3-P4 Temp Readback (PR 463) | 11-12 1:58 AM`
-- `❄️ | PREP | Lamp Change And AV Video Plan | 11-14 10:51 AM`
-- `📝 | OPS | Storage Register and Second-Copy Plan | 11-09 4:50 PM`
-- `☃️ | ORCHESTRATOR | Frozen Group Command | 11-17 1:06 AM`
+- `📸 | Tech | Research | Canon ELPH 340 HS Teardown | 08-18`
+- `🖥️ | Mickey | Build | Mac Studio Workstation Setup | 12-01`
+- `🎙️ | Audio Gear | Research | SM7B Preamp Booster Options | 12-01`
+- `👪 | Family | Build | Parents Contact Cards and Summary DB Cleanup | 12-02`
 
-Exactly four fields, separated by ` | `.
+Exactly five fields, separated by ` | `.
 
-- **Group emoji:** the emoji of the session's Claude Code sidebar group (for
-  example ❄️ Frozen, 🎥 AV By Dave, 🧪 Prompt Lab, 📝 Ops, 💻 Dev Tools,
-  🕹️ Games, 🧩 One Offs). Use the registry below when the session has no group
-  or the group has no emoji, and 📁 if neither applies. Use one emoji.
-- **PHASE:** one uppercase word or short phrase for the kind of work the session
-  owns from now on: RESEARCH, PLAN, DESIGN, BUILD, FIX, AUDIT, REVIEW, VERIFY,
-  PREP, RELEASE, ACCESS, OPS, FILE CLEANUP, SCHEDULED. ORCHESTRATOR is reserved
-  for a group's orchestrator session, which uses its persona emoji (☃️ for
-  Frozen) in place of the group emoji and stays pinned.
-- **Durable Purpose:** two to six words in Title Case naming why the session
-  still exists: the deliverable, owned area or blocker, not whatever it happened
-  to do first. Keep useful identifiers such as `(PR 463)` or `BUS073`. Don't
-  repeat the PHASE word. Keep a marker Dave added himself, such as KEEP.
-- **MM-DD h:mm AM/PM:** the session's creation time (`createdAt`) converted to
-  America/New_York. Late-evening UTC times fall on the previous day.
+- **Emoji:** one emoji that fits the subject. For a session about an
+  established project, prefer that project's emoji from the registry below so
+  the category stays recognizable.
+- **Project/Category:** the project or area the session covers, in Title Case
+  (for example Prompt Lab, Garden OS, Family, Smart Home, Mickey, Dev Tools).
+  Use the canonical project name when one exists.
+- **Phase:** whichever of **Research, Design, Build, Audit or Scheduled** best
+  matches what the session did, in Title Case. Orchestrator is reserved for a
+  group's orchestrator session, which uses its persona emoji (☃️ for Frozen)
+  and stays pinned.
+- **Title:** a short Title Case description of the work: the dominant
+  deliverable, not every topic. Keep useful identifiers such as `(PR 463)` or
+  `BUS073`, and keep a marker Dave added himself, such as KEEP.
+- **MM-DD:** the session date: the day the session was created (`createdAt`)
+  in America/New_York. Late-evening UTC times fall on the previous day. No
+  clock time.
 
-Keep the whole title under about 70 characters.
+Keep the whole title under about 80 characters.
 
 ## Stability
 
-The date and time never change: they identify the session. Rename only when the
-session's durable purpose or phase has really changed, or on Dave's request.
+The date never changes: it identifies the session. Rename only when the
+session's subject or phase has really changed, or on Dave's request.
 Status, verification results, traffic lights and "→ state" clauses belong in
 the report body, never in the title. A status change is not a reason to rename.
 
 ## Emoji registry
 
-The sidebar group emoji leads. This registry supplies the emoji for ungrouped
-sessions and for groups without one. Add a category only for substantial ongoing
-work, and record it here first.
+This registry supplies the preferred emoji for established projects. Sessions
+outside them use one emoji that fits the subject. Add a category only for
+substantial ongoing work, and record it here first.
 
 | Established project or category | Emoji |
 | --- | --- |
